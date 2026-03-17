@@ -1,0 +1,12 @@
+{
+  "name": "jingswap-party-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx partykit dev",
+    "deploy": "npx partykit deploy"
+  },
+  "dependencies": {
+    "partykit": "^0.0.110"
+  }
+}

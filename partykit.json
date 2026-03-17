@@ -1,0 +1,9 @@
+{
+  "$schema": "https://www.partykit.io/schema.json",
+  "name": "jingswap-chat",
+  "main": "src/server.ts",
+  "compatibilityDate": "2026-02-25",
+  "parties": {
+    "chat": "src/chat-server.ts"
+  }
+}
